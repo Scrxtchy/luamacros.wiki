@@ -1,1 +1,2 @@
-Welcome to the luamacros wiki!
+# LUAmacros wiki
+Please use the sidebar to navigate
